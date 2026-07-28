@@ -5,9 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-  <body>
+  <body class="flex items-center justify-center min-h-screen bg-gray-100 dark:bg-black transition-colors duration-300">
 
-    
+    <div class="w-full max-w-md mx-4 bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8">
+
+      <h1 class="text-2xl font-bold text-gray-800 dark:text-white mb-6 text-center">
+        Créer un compte
+      </h1>
+
+      <form class="space-y-5">
+        <div>
+          <label for="fullname" class="block text-sm font-medium text-gray-700 dark:text-gray-500 mb-1">
+            Nom complet
+          </label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Jean Dupont"
+            class="w-full px-4 py-2.5 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:focus:ring-blue-400 dark:focus:border-blue-400 outline-none transition duration-200"
+          />
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+            Adresse email <span class="text-red-500">*</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="exemple@email.com"
+            class="peer w-full px-4 py-2.5 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:focus:ring-blue-400 dark:focus:border-blue-400 outline-none transition duration-200 invalid:border-red-500 invalid:ring-red-500/50"
+          />
+          <p class="hidden peer-invalid:block mt-1 text-sm text-red-500 dark:text-red-400">
+            Veuillez entrer une adresse email valide.
+          </p>
+        </div>
+
+        <!-- Mot de passe -->
+        <div>
+          <label for="password" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+            Mot de passe
+          </label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="••••••••"
+            class="w-full px-4 py-2.5 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:focus:ring-blue-400 dark:focus:border-blue-400 outline-none transition duration-200"
+          />
+        </div>
+        <button
+          type="submit"
+          class="w-full px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition duration-200 cursor-pointer"
+        >
+          S'inscrire
+        </button>
+        <button
+          type="button"
+          disabled
+          class="w-full px-4 py-2.5 bg-gray-400 dark:bg-gray-700 text-white font-medium rounded-lg opacity-60 cursor-not-allowed transition duration-200"
+        >
+          Soumission désactivée
+        </button>
+
+      </form>
+    </div>
 
   </body>
 </html>
